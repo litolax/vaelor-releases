@@ -1,0 +1,11 @@
+{
+  "notes": "Vaelor 0.1.0-beta.5",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUnAxVllTaVN4MEY5V3gvRnc5K2RRMTQ4dkZUWlJVM2pGTkdJTUV5bDBldEUzYlBUSVpZbzhHWmdEM0JTQ2V1eDBiNHlKbkxjV29GZzhBdXpmVVRoZkZyWVBraDl5Q3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjA5OTc0CWZpbGU6dmFlbG9yLWxhdW5jaGVyLTAuMS4wLWJldGEuNS13aW5kb3dzLXg4Nl82NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMC1iZXRhLjUKSnpxMG1uaG9Nbk9FVi9lTTlrQkZCR0lVT3NoTWwrYlRkZUkyZjJlTzVyelJ3Wjhnb3N6UHlIS00vUFdxaUlyVmdJNjE1R3FYU0xIb0FPRkxtOVFyRGc9PQo=",
+      "url": "https://github.com/litolax/vaelor-releases/releases/download/v0.1.0-beta.5/vaelor-launcher-0.1.0-beta.5-windows-x86_64-setup.exe"
+    }
+  },
+  "pub_date": "2026-12-18T16:06:16Z",
+  "version": "0.1.0-beta.5"
+}
