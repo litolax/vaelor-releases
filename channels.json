@@ -2,6 +2,6 @@
   "format_version": 1,
   "kind": "channels",
   "key_id": "f13f1c26af10fb35",
-  "payload": "{\"format_version\":1,\"issued_at\":\"2026-12-24T12:37:52Z\",\"beta\":{\"version\":\"0.1.0-beta.11\",\"released_at\":\"2026-12-24T12:37:52Z\"}}",
-  "signature": "Y1g1i9tGhERQR5RQG7plj1gFZx6cUOdk8C05rDmX2wPI0rlWw0VzMEW7Kek8qaf4iJ38g9VvllXAoK6CRixrDg=="
+  "payload": "{\"format_version\":1,\"issued_at\":\"2026-12-24T22:59:28Z\",\"beta\":{\"version\":\"0.1.0-beta.12\",\"released_at\":\"2026-12-24T22:59:28Z\"}}",
+  "signature": "3hZPuPe/fc53vOlcMjSP1hNrSFPgQrofJKFxJW9sgt8a/SCV+xVqKY/9TvqtP8geNeEvr+C1LO+nul8ZjlEYDg=="
 }

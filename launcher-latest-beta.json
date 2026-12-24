@@ -1,11 +1,11 @@
 {
-  "notes": "Vaelor 0.1.0-beta.11",
+  "notes": "Vaelor 0.1.0-beta.12",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUnAxVllTaVN4MExDQzhYMzZleFNWRWpySzQ1aytXb0M2V0ZvZTRXMFBHRmpnODl1SjAzakV0K0xib212M3B3SC85TGMrTlpFWWRKdTg2Rm4yOWdSamVzYndrWUdua3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTE1ODcwCWZpbGU6dmFlbG9yLWxhdW5jaGVyLTAuMS4wLWJldGEuMTEtd2luZG93cy14ODZfNjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjAtYmV0YS4xMQphUENWVGpmN1pPSTZITTRoYmpUd05OeUJ2VDJHc3ZhMVE4R0RVVFVRSldsNVdJV20yeUlTQ3pVSmcwMHFxQjc2VUZpQnE3czhWb3Fpb2hnU1B5MzBEQT09Cg==",
-      "url": "https://github.com/litolax/vaelor-releases/releases/download/v0.1.0-beta.11/vaelor-launcher-0.1.0-beta.11-windows-x86_64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUnAxVllTaVN4MEttaks0Tk1yQ2Izdml6SVY5K1I2WW5CVG91OHQyWEpnRlhKRlQwL1lMaWlyWXgzZ0JmRTZpMjFoaFpvb201RnltczBsVDVmYXR4QnIyWHBUNnMxalFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTUzMTUwCWZpbGU6dmFlbG9yLWxhdW5jaGVyLTAuMS4wLWJldGEuMTItd2luZG93cy14ODZfNjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjAtYmV0YS4xMgpKR1BpSW1xTXVCRlZjWWtGNVMrV2ZpM25rdjdOb21JclFyazd3TXVHN3RJeUU1TEt3OC93dk5ES0Nrekg3TVZOOG1oTlo2VndRSGZzRktZZDF3UUJBdz09Cg==",
+      "url": "https://github.com/litolax/vaelor-releases/releases/download/v0.1.0-beta.12/vaelor-launcher-0.1.0-beta.12-windows-x86_64-setup.exe"
     }
   },
-  "pub_date": "2026-12-24T12:37:52Z",
-  "version": "0.1.0-beta.11"
+  "pub_date": "2026-12-24T22:59:28Z",
+  "version": "0.1.0-beta.12"
 }
