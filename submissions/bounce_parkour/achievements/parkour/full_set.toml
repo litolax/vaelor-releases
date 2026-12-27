@@ -1,0 +1,15 @@
+parent = "parkour/first_bounce"
+icon = "bounce_parkour:bounce_pad"
+frame = "goal"
+
+[goal]
+kind = "have"
+of = [
+    "bounce_parkour:bounce_soft",
+    "bounce_parkour:bounce_small",
+    "bounce_parkour:bounce_pad",
+    "bounce_parkour:bounce_strong",
+    "bounce_parkour:bounce_big",
+    "bounce_parkour:bounce_mega",
+]
+different = true

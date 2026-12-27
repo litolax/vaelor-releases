@@ -1,0 +1,5 @@
+# Дорожка ускорения: 4 доски и 2 железных слитка.
+type = "shaped"
+pattern = ["#i", "#i"]
+key = { "#" = "#planks", "i" = "core:iron_ingot" }
+result = { item = "bounce_parkour:speed_track", count = 1 }

@@ -1,0 +1,12 @@
+# Мягкий батут: bounce 8, по формуле h = 8² / (2·26) ≈ 1.2 блока.
+sounds = "core:wood"
+render = "opaque"
+hardness = 0.8
+tool = "axe"
+bounce = 8
+map_color = "#8fd14f"
+
+[textures]
+top = "bounce_parkour:block/bounce_soft_top"
+side = "bounce_parkour:block/bounce_soft_side"
+bottom = "bounce_parkour:block/pad_bottom"

@@ -1,0 +1,12 @@
+# Большой батут: bounce 36, по формуле h = 36² / (2·26) ≈ 24.9 блока.
+sounds = "core:wood"
+render = "opaque"
+hardness = 1.4
+tool = "axe"
+bounce = 36
+map_color = "#f43f5e"
+
+[textures]
+top = "bounce_parkour:block/bounce_big_top"
+side = "bounce_parkour:block/bounce_big_side"
+bottom = "bounce_parkour:block/pad_bottom"

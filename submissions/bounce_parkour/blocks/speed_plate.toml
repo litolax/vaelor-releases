@@ -1,0 +1,13 @@
+# Плита ускорения: speed 3.5, grip 1.0.
+sounds = "core:stone"
+render = "opaque"
+hardness = 1.8
+tool = "pickaxe"
+speed = 3.5
+grip = 1.0
+map_color = "#e8e8ec"
+
+[textures]
+top = "bounce_parkour:block/speed_plate_top"
+side = "bounce_parkour:block/speed_plate_side"
+bottom = "bounce_parkour:block/speed_plate_bottom"

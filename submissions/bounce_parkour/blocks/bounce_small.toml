@@ -1,0 +1,12 @@
+# Малый батут: bounce 14, по формуле h = 14² / (2·26) ≈ 3.8 блока.
+sounds = "core:wood"
+render = "opaque"
+hardness = 0.8
+tool = "axe"
+bounce = 14
+map_color = "#ffd23f"
+
+[textures]
+top = "bounce_parkour:block/bounce_small_top"
+side = "bounce_parkour:block/bounce_small_side"
+bottom = "bounce_parkour:block/pad_bottom"

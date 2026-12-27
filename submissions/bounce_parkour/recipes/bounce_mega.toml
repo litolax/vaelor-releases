@@ -1,0 +1,5 @@
+# Мега-батут: 4 доски, 4 железных слитка, уголь в центре.
+type = "shaped"
+pattern = ["i#i", "#c#", "i#i"]
+key = { "#" = "#planks", "i" = "core:iron_ingot", "c" = "core:coal" }
+result = { item = "bounce_parkour:bounce_mega", count = 1 }

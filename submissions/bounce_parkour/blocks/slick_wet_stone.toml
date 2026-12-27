@@ -1,0 +1,11 @@
+# Мокрый камень: grip 0.30, speed 1.0.
+sounds = "core:stone"
+render = "opaque"
+hardness = 1.2
+tool = "pickaxe"
+grip = 0.3
+speed = 1.0
+map_color = "#4a5560"
+
+[textures]
+all = "bounce_parkour:block/slick_wet_stone"

@@ -1,0 +1,5 @@
+# Лиана-лестница: 7 палочек, как лестница ядра.
+type = "shaped"
+pattern = ["| |", "|||", "| |"]
+key = { "|" = "core:stick" }
+result = { item = "bounce_parkour:vine_ladder", count = 2 }

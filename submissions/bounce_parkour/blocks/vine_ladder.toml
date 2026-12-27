@@ -1,0 +1,15 @@
+# Лиана-лестница: форма как у лестницы ядра, своя модель и своя текстура лианы.
+sounds = "core:wood"
+model = "bounce_parkour:block/vine_ladder"
+solid = false
+climbable = true
+orientation = { kind = "horizontal", facing = "clicked" }
+needs_support = "behind"
+map_color = "#4f7a34"
+hardness = 0.5
+tool = "axe"
+light_absorb = 0
+
+[[selection]]
+from = [0, 0, 14]
+to = [16, 16, 16]

@@ -1,0 +1,12 @@
+# Батут: bounce 20, по формуле h = 20² / (2·26) ≈ 7.7 блока.
+sounds = "core:wood"
+render = "opaque"
+hardness = 1.0
+tool = "axe"
+bounce = 20
+map_color = "#ff9d3c"
+
+[textures]
+top = "bounce_parkour:block/bounce_pad_top"
+side = "bounce_parkour:block/bounce_pad_side"
+bottom = "bounce_parkour:block/pad_bottom"

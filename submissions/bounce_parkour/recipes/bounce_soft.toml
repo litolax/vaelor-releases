@@ -1,0 +1,5 @@
+# Мягкий батут: 4 доски в 2×2.
+type = "shaped"
+pattern = ["##", "##"]
+key = { "#" = "#planks" }
+result = { item = "bounce_parkour:bounce_soft", count = 1 }

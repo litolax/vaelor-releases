@@ -1,0 +1,7 @@
+tab = "parkour"
+icon = "bounce_parkour:bounce_mega"
+
+[goal]
+kind = "place"
+of = ["bounce_parkour:bounce_mega"]
+count = 1
