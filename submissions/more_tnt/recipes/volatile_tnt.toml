@@ -1,0 +1,3 @@
+type = "shapeless"
+ingredients = ["core:thunder_crate", "#coal"]
+result = { item = "more_tnt:volatile_tnt" }

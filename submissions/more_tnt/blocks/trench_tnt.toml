@@ -1,0 +1,36 @@
+# Окопный динамит / Trench TNT: Быстрый и дешёвый заряд для окопов и укрытий.
+sounds = "core:thunder_crate"
+render = "opaque"
+map_color = "#827717"
+hardness = 0.5
+blast_resistance = 0.0
+tool = "axe"
+tags = ["ignitable"]
+
+[textures]
+top = "more_tnt:block/trench_tnt_top"
+side = "more_tnt:block/trench_tnt_side"
+bottom = "more_tnt:block/trench_tnt_bottom"
+
+[explosive]
+fuse_secs = 2.0
+chain_fuse_secs = [0.1, 0.5]
+power = 3.5
+drop_chance = 0.9
+damage = 9
+damage_factor = { peaceful = 0.0, easy = 0.5, hard = 1.2 }
+radius = 3.0
+knockback_speed = 6.0
+knockback_lift = 3.0
+hop_speed = 3.0
+shake_degrees = 1.0
+flash = "#e8d8a0"
+fuse_particles = { kind = "core:fuse_spark", count = 1, spread = 0.1 }
+blast_particles = [
+    { kind = "core:blast_flash", count = 10, spread = 0.8 },
+    { kind = "core:blast_ember", count = 20, spread = 1.2 },
+    { kind = "core:blast_smoke", count = 22, spread = 1.6 }
+]
+
+[signal]
+kind = "ignites"

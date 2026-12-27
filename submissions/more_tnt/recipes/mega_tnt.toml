@@ -1,0 +1,4 @@
+type = "shaped"
+pattern = ["hh", "hh"]
+key = { "h" = "more_tnt:heavy_tnt" }
+result = { item = "more_tnt:mega_tnt" }

@@ -1,0 +1,36 @@
+# Заряд динамитной стрелы / Arrow Charge: скрытый блок-взрывчатка для [projectile] blasts.
+# В списке предметов его нет (item = false), рецепт не нужен; сила, урон, звук и частицы
+# взрыва стрелы берутся отсюда. Текстуры — от малого динамита.
+sounds = "core:thunder_crate"
+render = "opaque"
+map_color = "#ff9d3c"
+hardness = 0.5
+blast_resistance = 0.0
+tool = "axe"
+item = false
+drops = []
+tags = ["ignitable"]
+
+[textures]
+top = "more_tnt:block/small_tnt_top"
+side = "more_tnt:block/small_tnt_side"
+bottom = "more_tnt:block/small_tnt_bottom"
+
+[explosive]
+fuse_secs = 0.5
+chain_fuse_secs = [0.05, 0.2]
+power = 3.0
+drop_chance = 0.35
+damage = 45
+damage_factor = { peaceful = 0.0, easy = 0.6, hard = 1.5 }
+radius = 6.0
+knockback_speed = 12.0
+knockback_lift = 6.0
+shake_degrees = 3.0
+flash = "#ffcf8a"
+fuse_particles = { kind = "core:fuse_spark", count = 1, spread = 0.1 }
+blast_particles = [
+    { kind = "core:blast_flash", count = 20, spread = 1.2 },
+    { kind = "core:blast_ember", count = 40, spread = 1.8 },
+    { kind = "core:blast_smoke", count = 30, spread = 2.2 },
+]

@@ -1,0 +1,18 @@
+# Dynamite arrow: a dynamite-tipped arrow that explodes on impact.
+# The blast is defined by the hidden block more_tnt:arrow_charge ([explosive]);
+# the direct hit is a little stronger than a plain core arrow.
+texture = "more_tnt:item/dynamite_arrow"
+
+[projectile]
+kind = "dynamite_arrow"
+gravity = 20.0
+drag = 0.15
+water_drag = 4.0
+damage = 8
+knockback_speed = 4.0
+knockback_lift = 2.5
+lifetime_secs = 300.0
+pickup = true
+point_deg = 45.0
+scale = 0.85
+blasts = "more_tnt:arrow_charge"

@@ -1,0 +1,4 @@
+type = "shaped"
+pattern = ["cc", "cc"]
+key = { "c" = "more_tnt:compact_tnt" }
+result = { item = "more_tnt:medium_tnt" }

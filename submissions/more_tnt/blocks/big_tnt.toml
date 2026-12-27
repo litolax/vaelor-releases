@@ -1,0 +1,37 @@
+# Большой динамит: мощный заряд из четырёх обычных.
+sounds = "core:thunder_crate"
+render = "opaque"
+map_color = "#7a2f8f"
+hardness = 0.5
+blast_resistance = 0.0
+tool = "axe"
+tags = ["ignitable"]
+
+[textures]
+top = "more_tnt:block/big_tnt_top"
+side = "more_tnt:block/big_tnt_side"
+bottom = "more_tnt:block/big_tnt_bottom"
+
+[explosive]
+fuse_secs = 6.0
+chain_fuse_secs = [0.4, 1.2]
+power = 7.0
+drop_chance = 0.25
+damage_curve = [80, 70, 60, 50, 40, 30, 22, 16, 11, 7, 3]
+damage_factor = { peaceful = 0.0, easy = 0.6, hard = 1.5 }
+radius = 12.0
+knockback_speed = 18.0
+knockback_lift = 10.0
+throws_items = true
+hop_speed = 4.0
+shake_degrees = 5.0
+flash = "#f0c8ff"
+fuse_particles = { kind = "core:fuse_spark", count = 1, spread = 0.1 }
+blast_particles = [
+    { kind = "core:blast_flash", count = 48, spread = 2.0 },
+    { kind = "core:blast_ember", count = 120, spread = 3.0 },
+    { kind = "core:blast_smoke", count = 80, spread = 4.0 },
+]
+
+[signal]
+kind = "ignites"

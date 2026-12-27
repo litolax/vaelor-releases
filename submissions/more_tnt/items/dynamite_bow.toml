@@ -1,0 +1,42 @@
+# Dynamite bow: a separate bow that shoots more_tnt:dynamite_arrow (ammo kind is its own,
+# so the vanilla bow does not use these arrows). Display/drawn values follow core:bow.
+texture = "more_tnt:item/dynamite_bow"
+group = "weapon"
+
+[tool]
+kind = "bow"
+speed = 1.0
+tier = 0
+durability = 320
+
+[launcher]
+ammo = "dynamite_arrow"
+draw_secs = 1.4
+min_draw = 0.2
+speed = 34.0
+spread_deg = 0.9
+wear = 1
+draw_textures = ["more_tnt:item/dynamite_bow_draw_1", "more_tnt:item/dynamite_bow_draw_2", "more_tnt:item/dynamite_bow_draw_3"]
+
+[repair]
+materials = ["core:dusk_thread"]
+
+[launcher.drawn.firstperson_righthand]
+rotation = [116.9, 74.4, -158.0]
+translation = [-4.7, 5.7, -3.1]
+scale = [0.75, 0.75, 0.75]
+
+[launcher.drawn.thirdperson_righthand]
+rotation = [0.0, 90.0, -45.0]
+translation = [0.0, -1.0, 1.1]
+scale = [0.85, 0.85, 0.85]
+
+[display.firstperson_righthand]
+rotation = [0.0, 100.0, -10.0]
+translation = [0.7, 5.2, -1.7]
+scale = [0.75, 0.75, 0.75]
+
+[display.thirdperson_righthand]
+rotation = [0.0, 90.0, 45.0]
+translation = [0.0, -0.6, 1.0]
+scale = [0.85, 0.85, 0.85]

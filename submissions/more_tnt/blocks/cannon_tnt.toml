@@ -1,0 +1,37 @@
+# Пушечный динамит / Cannon TNT: Мощный толчок: отбрасывает далеко и высоко.
+sounds = "core:thunder_crate"
+render = "opaque"
+map_color = "#607d8b"
+hardness = 0.5
+blast_resistance = 0.0
+tool = "axe"
+tags = ["ignitable"]
+
+[textures]
+top = "more_tnt:block/cannon_tnt_top"
+side = "more_tnt:block/cannon_tnt_side"
+bottom = "more_tnt:block/cannon_tnt_bottom"
+
+[explosive]
+fuse_secs = 4.0
+chain_fuse_secs = [0.3, 1.0]
+power = 5.0
+drop_chance = 0.35
+damage = 30
+damage_factor = { peaceful = 0.0, easy = 0.6, hard = 1.45 }
+radius = 8.0
+knockback_speed = 28.0
+knockback_lift = 16.0
+throws_items = true
+hop_speed = 6.0
+shake_degrees = 4.0
+flash = "#ffe0b0"
+fuse_particles = { kind = "core:fuse_spark", count = 1, spread = 0.1 }
+blast_particles = [
+    { kind = "core:blast_flash", count = 26, spread = 1.6 },
+    { kind = "core:blast_ember", count = 60, spread = 2.4 },
+    { kind = "core:blast_smoke", count = 40, spread = 2.6 }
+]
+
+[signal]
+kind = "ignites"

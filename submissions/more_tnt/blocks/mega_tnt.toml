@@ -1,0 +1,37 @@
+# Мега-динамит / Mega TNT: Огромная воронка и высокий урон. Отбегайте очень далеко.
+sounds = "core:thunder_crate"
+render = "opaque"
+map_color = "#ab47bc"
+hardness = 0.5
+blast_resistance = 0.0
+tool = "axe"
+tags = ["ignitable"]
+
+[textures]
+top = "more_tnt:block/mega_tnt_top"
+side = "more_tnt:block/mega_tnt_side"
+bottom = "more_tnt:block/mega_tnt_bottom"
+
+[explosive]
+fuse_secs = 7.0
+chain_fuse_secs = [0.5, 1.5]
+power = 7.5
+drop_chance = 0.15
+damage_curve = [95, 84, 73, 62, 52, 43, 34, 26, 19, 13, 8, 4]
+damage_factor = { peaceful = 0.0, easy = 0.6, hard = 1.5 }
+radius = 13.0
+knockback_speed = 20.0
+knockback_lift = 11.0
+throws_items = true
+hop_speed = 5.0
+shake_degrees = 6.0
+flash = "#ffd8e8"
+fuse_particles = { kind = "core:fuse_spark", count = 1, spread = 0.1 }
+blast_particles = [
+    { kind = "core:blast_flash", count = 40, spread = 2.2 },
+    { kind = "core:blast_ember", count = 100, spread = 3.0 },
+    { kind = "core:blast_smoke", count = 70, spread = 3.5 }
+]
+
+[signal]
+kind = "ignites"

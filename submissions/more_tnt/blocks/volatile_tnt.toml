@@ -1,0 +1,37 @@
+# Нестабильный динамит: фитиль 0.6 секунды и сильный взрыв.
+sounds = "core:thunder_crate"
+render = "opaque"
+map_color = "#d43b3b"
+hardness = 0.5
+blast_resistance = 0.0
+tool = "axe"
+tags = ["ignitable"]
+
+[textures]
+top = "more_tnt:block/volatile_tnt_top"
+side = "more_tnt:block/volatile_tnt_side"
+bottom = "more_tnt:block/volatile_tnt_bottom"
+
+[explosive]
+fuse_secs = 0.6
+chain_fuse_secs = [0.05, 0.2]
+power = 6.0
+drop_chance = 0.1
+damage = 60
+damage_factor = { peaceful = 0.0, easy = 0.6, hard = 1.5 }
+radius = 9.0
+knockback_speed = 16.0
+knockback_lift = 8.0
+throws_items = true
+hop_speed = 8.0
+shake_degrees = 6.0
+flash = "#ff5a4a"
+fuse_particles = { kind = "core:fuse_spark", count = 1, spread = 0.1 }
+blast_particles = [
+    { kind = "core:blast_flash", count = 24, spread = 1.2 },
+    { kind = "core:blast_ember", count = 90, spread = 2.0 },
+    { kind = "core:blast_smoke", count = 50, spread = 2.0 },
+]
+
+[signal]
+kind = "ignites"

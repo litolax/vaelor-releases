@@ -1,0 +1,35 @@
+# Компактный динамит / Compact TNT: Плотный заряд средней силы с коротким фитилём.
+sounds = "core:thunder_crate"
+render = "opaque"
+map_color = "#8bc34a"
+hardness = 0.5
+blast_resistance = 0.0
+tool = "axe"
+tags = ["ignitable"]
+
+[textures]
+top = "more_tnt:block/compact_tnt_top"
+side = "more_tnt:block/compact_tnt_side"
+bottom = "more_tnt:block/compact_tnt_bottom"
+
+[explosive]
+fuse_secs = 2.0
+chain_fuse_secs = [0.1, 0.5]
+power = 2.5
+drop_chance = 0.8
+damage = 16
+damage_factor = { peaceful = 0.0, easy = 0.5, hard = 1.25 }
+radius = 3.0
+knockback_speed = 6.0
+knockback_lift = 3.0
+hop_speed = 4.0
+shake_degrees = 1.0
+flash = "#ffe0a0"
+fuse_particles = { kind = "core:fuse_spark", count = 1, spread = 0.1 }
+blast_particles = [
+    { kind = "core:blast_flash", count = 10, spread = 0.8 },
+    { kind = "core:blast_smoke", count = 14, spread = 1.0 }
+]
+
+[signal]
+kind = "ignites"

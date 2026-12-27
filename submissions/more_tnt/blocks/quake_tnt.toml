@@ -1,0 +1,37 @@
+# Землетряс / Quake TNT: Бьёт по площади: очень широкий радиус и максимальная тряска.
+sounds = "core:thunder_crate"
+render = "opaque"
+map_color = "#4e342e"
+hardness = 0.5
+blast_resistance = 0.0
+tool = "axe"
+tags = ["ignitable"]
+
+[textures]
+top = "more_tnt:block/quake_tnt_top"
+side = "more_tnt:block/quake_tnt_side"
+bottom = "more_tnt:block/quake_tnt_bottom"
+
+[explosive]
+fuse_secs = 7.0
+chain_fuse_secs = [0.5, 1.5]
+power = 6.0
+drop_chance = 0.2
+damage = 40
+damage_factor = { peaceful = 0.0, easy = 0.6, hard = 1.4 }
+radius = 14.0
+knockback_speed = 20.0
+knockback_lift = 10.0
+throws_items = true
+hop_speed = 2.0
+shake_degrees = 10.0
+flash = "#d0a070"
+fuse_particles = { kind = "core:fuse_spark", count = 1, spread = 0.1 }
+blast_particles = [
+    { kind = "core:blast_flash", count = 36, spread = 2.4 },
+    { kind = "core:blast_ember", count = 80, spread = 3.2 },
+    { kind = "core:blast_smoke", count = 90, spread = 4.2 }
+]
+
+[signal]
+kind = "ignites"

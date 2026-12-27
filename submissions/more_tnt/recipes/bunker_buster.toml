@@ -1,0 +1,3 @@
+type = "shapeless"
+ingredients = ["more_tnt:demolition_charge", "core:cinder_shard"]
+result = { item = "more_tnt:bunker_buster" }

@@ -1,0 +1,36 @@
+# Кристальный динамит / Crystal TNT: Звонкий взрыв средней мощности с яркой вспышкой.
+sounds = "core:thunder_crate"
+render = "opaque"
+map_color = "#80deea"
+hardness = 0.5
+blast_resistance = 0.0
+tool = "axe"
+tags = ["ignitable"]
+
+[textures]
+top = "more_tnt:block/crystal_tnt_top"
+side = "more_tnt:block/crystal_tnt_side"
+bottom = "more_tnt:block/crystal_tnt_bottom"
+
+[explosive]
+fuse_secs = 4.0
+chain_fuse_secs = [0.2, 0.8]
+power = 6.5
+drop_chance = 0.4
+damage = 50
+damage_factor = { peaceful = 0.0, easy = 0.6, hard = 1.45 }
+radius = 9.0
+knockback_speed = 14.0
+knockback_lift = 7.0
+hop_speed = 3.0
+shake_degrees = 3.5
+flash = "#b8f6ff"
+fuse_particles = { kind = "core:fuse_spark", count = 1, spread = 0.1 }
+blast_particles = [
+    { kind = "core:blast_flash", count = 34, spread = 1.8 },
+    { kind = "core:blast_ember", count = 70, spread = 2.4 },
+    { kind = "core:blast_smoke", count = 50, spread = 2.8 }
+]
+
+[signal]
+kind = "ignites"

@@ -1,0 +1,4 @@
+type = "shaped"
+pattern = ["mmm", "m*m", "mmm"]
+key = { "m" = "more_tnt:mega_tnt", "*" = "core:cinder_shard" }
+result = { item = "more_tnt:nova_charge" }

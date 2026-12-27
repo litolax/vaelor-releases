@@ -1,0 +1,4 @@
+type = "shaped"
+pattern = ["###", "#*#", "###"]
+key = { "#" = "core:thunder_crate", "*" = "core:iron_block" }
+result = { item = "more_tnt:titan_tnt" }

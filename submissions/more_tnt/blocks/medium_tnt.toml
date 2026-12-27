@@ -1,0 +1,37 @@
+# Средний динамит / Medium TNT: Золотая середина: заметный взрыв и приличный радиус.
+sounds = "core:thunder_crate"
+render = "opaque"
+map_color = "#00acc1"
+hardness = 0.5
+blast_resistance = 0.0
+tool = "axe"
+tags = ["ignitable"]
+
+[textures]
+top = "more_tnt:block/medium_tnt_top"
+side = "more_tnt:block/medium_tnt_side"
+bottom = "more_tnt:block/medium_tnt_bottom"
+
+[explosive]
+fuse_secs = 4.0
+chain_fuse_secs = [0.3, 1.0]
+power = 4.0
+drop_chance = 0.5
+damage = 28
+damage_factor = { peaceful = 0.0, easy = 0.55, hard = 1.35 }
+radius = 5.5
+knockback_speed = 10.0
+knockback_lift = 5.0
+throws_items = true
+hop_speed = 4.0
+shake_degrees = 2.0
+flash = "#ffe9c8"
+fuse_particles = { kind = "core:fuse_spark", count = 1, spread = 0.1 }
+blast_particles = [
+    { kind = "core:blast_flash", count = 20, spread = 1.1 },
+    { kind = "core:blast_ember", count = 40, spread = 1.6 },
+    { kind = "core:blast_smoke", count = 30, spread = 2.0 }
+]
+
+[signal]
+kind = "ignites"

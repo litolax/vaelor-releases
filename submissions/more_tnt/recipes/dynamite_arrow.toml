@@ -1,0 +1,4 @@
+# Four arrows with a dynamite head: an arrow and a dynamite.
+type = "shapeless"
+ingredients = ["core:arrow", "core:thunder_crate"]
+result = { item = "more_tnt:dynamite_arrow", count = 4 }

@@ -1,0 +1,3 @@
+type = "shapeless"
+ingredients = ["core:thunder_crate", "core:sand", "core:sand"]
+result = { item = "more_tnt:small_tnt", count = 3 }

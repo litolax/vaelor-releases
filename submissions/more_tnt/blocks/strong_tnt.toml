@@ -1,0 +1,37 @@
+# Сильный динамит / Strong TNT: Заметно мощнее среднего, с ощутимым толчком.
+sounds = "core:thunder_crate"
+render = "opaque"
+map_color = "#2e7d32"
+hardness = 0.5
+blast_resistance = 0.0
+tool = "axe"
+tags = ["ignitable"]
+
+[textures]
+top = "more_tnt:block/strong_tnt_top"
+side = "more_tnt:block/strong_tnt_side"
+bottom = "more_tnt:block/strong_tnt_bottom"
+
+[explosive]
+fuse_secs = 5.0
+chain_fuse_secs = [0.3, 1.0]
+power = 5.5
+drop_chance = 0.35
+damage = 45
+damage_factor = { peaceful = 0.0, easy = 0.6, hard = 1.45 }
+radius = 7.5
+knockback_speed = 14.0
+knockback_lift = 7.0
+throws_items = true
+hop_speed = 4.0
+shake_degrees = 3.0
+flash = "#ffe2c8"
+fuse_particles = { kind = "core:fuse_spark", count = 1, spread = 0.1 }
+blast_particles = [
+    { kind = "core:blast_flash", count = 28, spread = 1.5 },
+    { kind = "core:blast_ember", count = 60, spread = 2.0 },
+    { kind = "core:blast_smoke", count = 40, spread = 2.5 }
+]
+
+[signal]
+kind = "ignites"
