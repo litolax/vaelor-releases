@@ -1,0 +1,5 @@
+# Лиана-лестница: 6 палочек и 3 нити (плети) вместо лестницы core из 7 палочек.
+type = "shaped"
+pattern = ["|t|", "|t|", "|t|"]
+key = { "|" = "core:stick", "t" = "core:dusk_thread" }
+result = { item = "bounce_parkour:vine_ladder", count = 2 }

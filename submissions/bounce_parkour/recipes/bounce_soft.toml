@@ -1,0 +1,5 @@
+# Мягкий батут: 3 доски уголком (не 2×2, иначе совпадает с рецептом верстака core).
+type = "shaped"
+pattern = ["##", "# "]
+key = { "#" = "#planks" }
+result = { item = "bounce_parkour:bounce_soft", count = 1 }

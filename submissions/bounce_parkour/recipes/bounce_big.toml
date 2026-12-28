@@ -1,0 +1,5 @@
+# Большой батут: 4 доски, 4 палочки, уголь в центре.
+type = "shaped"
+pattern = ["s#s", "#c#", "s#s"]
+key = { "#" = "#planks", "s" = "core:stick", "c" = "core:coal" }
+result = { item = "bounce_parkour:bounce_big", count = 1 }

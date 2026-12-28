@@ -1,0 +1,13 @@
+# Дорожка ускорения: speed 2.0, grip 1.0.
+sounds = "core:stone"
+render = "opaque"
+hardness = 1.2
+tool = "pickaxe"
+speed = 2.0
+grip = 1.0
+map_color = "#ffcc4a"
+
+[textures]
+top = "bounce_parkour:block/speed_track_top"
+side = "bounce_parkour:block/speed_track_side"
+bottom = "bounce_parkour:block/speed_track_bottom"

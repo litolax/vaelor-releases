@@ -1,0 +1,12 @@
+# Сильный батут: bounce 28, по формуле h = 28² / (2·26) ≈ 15.1 блока.
+sounds = "core:wood"
+render = "opaque"
+hardness = 1.2
+tool = "axe"
+bounce = 28
+map_color = "#ff6b3d"
+
+[textures]
+top = "bounce_parkour:block/bounce_strong_top"
+side = "bounce_parkour:block/bounce_strong_side"
+bottom = "bounce_parkour:block/pad_bottom"

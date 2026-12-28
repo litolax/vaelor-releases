@@ -1,0 +1,5 @@
+# Мокрый камень: 4 булыжника и 2 песка.
+type = "shaped"
+pattern = ["#s", "#s"]
+key = { "#" = "core:cobblestone", "s" = "core:sand" }
+result = { item = "bounce_parkour:slick_wet_stone", count = 1 }

@@ -1,0 +1,5 @@
+# Батут: 2 доски и 2 палочки.
+type = "shaped"
+pattern = ["#s", "#s"]
+key = { "#" = "#planks", "s" = "core:stick" }
+result = { item = "bounce_parkour:bounce_pad", count = 1 }

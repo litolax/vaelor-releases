@@ -1,0 +1,5 @@
+# Плита ускорения: 2 доски и 7 железных слитков в 3×3.
+type = "shaped"
+pattern = ["iii", "#i#", "iii"]
+key = { "#" = "#planks", "i" = "core:iron_ingot" }
+result = { item = "bounce_parkour:speed_plate", count = 1 }

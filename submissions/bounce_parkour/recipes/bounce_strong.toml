@@ -1,0 +1,5 @@
+# Сильный батут: 2 доски, железный слиток и палочка.
+type = "shaped"
+pattern = ["#i", "#s"]
+key = { "#" = "#planks", "i" = "core:iron_ingot", "s" = "core:stick" }
+result = { item = "bounce_parkour:bounce_strong", count = 1 }

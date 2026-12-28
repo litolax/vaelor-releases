@@ -1,0 +1,12 @@
+# Мега-батут: bounce 48, по формуле h = 48² / (2·26) ≈ 44.3 блока. Предел мода.
+sounds = "core:wood"
+render = "opaque"
+hardness = 1.6
+tool = "axe"
+bounce = 48
+map_color = "#c026d3"
+
+[textures]
+top = "bounce_parkour:block/bounce_mega_top"
+side = "bounce_parkour:block/bounce_mega_side"
+bottom = "bounce_parkour:block/pad_bottom"

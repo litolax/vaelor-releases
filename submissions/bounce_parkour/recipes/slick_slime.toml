@@ -1,0 +1,5 @@
+# Слизь-камень: 4 куска глины в 2×2.
+type = "shaped"
+pattern = ["##", "##"]
+key = { "#" = "core:mud" }
+result = { item = "bounce_parkour:slick_slime", count = 1 }

@@ -1,0 +1,5 @@
+# Малый батут: 3 доски и 1 палочка.
+type = "shaped"
+pattern = ["##", "#s"]
+key = { "#" = "#planks", "s" = "core:stick" }
+result = { item = "bounce_parkour:bounce_small", count = 1 }

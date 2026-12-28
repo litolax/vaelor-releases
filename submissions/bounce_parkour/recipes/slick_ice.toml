@@ -1,0 +1,5 @@
+# Скользкий лёд: 3 снежных блока уголком (не 2×2, иначе совпадает с рецептом льда core).
+type = "shaped"
+pattern = ["##", "# "]
+key = { "#" = "core:snow" }
+result = { item = "bounce_parkour:slick_ice", count = 2 }
