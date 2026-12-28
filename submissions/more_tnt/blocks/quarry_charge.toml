@@ -1,0 +1,36 @@
+# Карьерный заряд / Quarry Charge: Ровно вскрывает породу, все выбитые блоки падают предметами.
+sounds = "core:thunder_crate"
+render = "opaque"
+map_color = "#c9a06a"
+hardness = 0.5
+blast_resistance = 0.0
+tool = "axe"
+tags = ["ignitable"]
+
+[textures]
+top = "more_tnt:block/quarry_charge_top"
+side = "more_tnt:block/quarry_charge_side"
+bottom = "more_tnt:block/quarry_charge_bottom"
+
+[explosive]
+fuse_secs = 4.0
+chain_fuse_secs = [0.3, 1.0]
+power = 4.5
+drop_chance = 1.0
+damage = 8
+damage_factor = { peaceful = 0.0, easy = 0.5, hard = 1.2 }
+radius = 5.0
+knockback_speed = 6.0
+knockback_lift = 3.0
+hop_speed = 2.0
+shake_degrees = 1.5
+flash = "#ffe1a6"
+fuse_particles = { kind = "core:fuse_spark", count = 1, spread = 0.1 }
+blast_particles = [
+    { kind = "core:blast_flash", count = 12, spread = 0.9 },
+    { kind = "core:blast_ember", count = 30, spread = 1.8 },
+    { kind = "core:blast_smoke", count = 36, spread = 2.2 }
+]
+
+[signal]
+kind = "ignites"

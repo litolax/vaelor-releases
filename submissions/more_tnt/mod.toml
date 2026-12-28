@@ -1,0 +1,9 @@
+format_version = 1
+id = "more_tnt"
+name = "More TNT"
+version = "0.2.0"
+vaelor = ">=0.2.0, <0.3.0"
+api_version = 1
+
+[dependencies]
+core = "^0.1"

@@ -1,0 +1,37 @@
+# Судный день / Doomsday Charge: Почти предел движка: радиус 64, урон 650, фитиль 40 секунд.
+sounds = "core:thunder_crate"
+render = "opaque"
+map_color = "#2b0f12"
+hardness = 0.5
+blast_resistance = 0.0
+tool = "axe"
+tags = ["ignitable"]
+
+[textures]
+top = "more_tnt:block/doomsday_charge_top"
+side = "more_tnt:block/doomsday_charge_side"
+bottom = "more_tnt:block/doomsday_charge_bottom"
+
+[explosive]
+fuse_secs = 40.0
+chain_fuse_secs = [1.5, 4.0]
+power = 32.0
+drop_chance = 0.03
+damage = 650
+damage_factor = { peaceful = 0.0, easy = 0.6, hard = 1.5 }
+radius = 64.0
+knockback_speed = 75.0
+knockback_lift = 50.0
+throws_items = true
+hop_speed = 6.0
+shake_degrees = 10.0
+flash = "#ff6644"
+fuse_particles = { kind = "core:fuse_spark", count = 1, spread = 0.1 }
+blast_particles = [
+    { kind = "core:blast_flash", count = 88, spread = 5.5 },
+    { kind = "core:blast_ember", count = 240, spread = 7.0 },
+    { kind = "core:blast_smoke", count = 180, spread = 8.0 }
+]
+
+[signal]
+kind = "ignites"

@@ -1,0 +1,36 @@
+# Бункеробой / Bunker Buster: Максимальная сила взрыва вглубь при умеренном радиусе.
+sounds = "core:thunder_crate"
+render = "opaque"
+map_color = "#3e2723"
+hardness = 0.5
+blast_resistance = 0.0
+tool = "axe"
+tags = ["ignitable"]
+
+[textures]
+top = "more_tnt:block/bunker_buster_top"
+side = "more_tnt:block/bunker_buster_side"
+bottom = "more_tnt:block/bunker_buster_bottom"
+
+[explosive]
+fuse_secs = 10.0
+chain_fuse_secs = [0.6, 1.8]
+power = 8.0
+drop_chance = 0.4
+damage = 30
+damage_factor = { peaceful = 0.0, easy = 0.55, hard = 1.35 }
+radius = 6.0
+knockback_speed = 10.0
+knockback_lift = 5.0
+hop_speed = 1.0
+shake_degrees = 4.0
+flash = "#ffb080"
+fuse_particles = { kind = "core:fuse_spark", count = 1, spread = 0.1 }
+blast_particles = [
+    { kind = "core:blast_flash", count = 30, spread = 1.6 },
+    { kind = "core:blast_ember", count = 70, spread = 2.4 },
+    { kind = "core:blast_smoke", count = 60, spread = 3.0 }
+]
+
+[signal]
+kind = "ignites"

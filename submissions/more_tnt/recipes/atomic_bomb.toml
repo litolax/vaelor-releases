@@ -1,0 +1,4 @@
+type = "shaped"
+pattern = ["ddd", "d*d", "ddd"]
+key = { "d" = "more_tnt:doomsday_charge", "*" = "core:vesperite_shard" }
+result = { item = "more_tnt:atomic_bomb" }

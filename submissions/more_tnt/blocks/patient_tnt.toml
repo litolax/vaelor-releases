@@ -1,0 +1,36 @@
+# Терпеливый динамит / Patient TNT: Фитиль 30 секунд: для засад и ловушек.
+sounds = "core:thunder_crate"
+render = "opaque"
+map_color = "#14532d"
+hardness = 0.5
+blast_resistance = 0.0
+tool = "axe"
+tags = ["ignitable"]
+
+[textures]
+top = "more_tnt:block/patient_tnt_top"
+side = "more_tnt:block/patient_tnt_side"
+bottom = "more_tnt:block/patient_tnt_bottom"
+
+[explosive]
+fuse_secs = 30.0
+chain_fuse_secs = [1.0, 3.0]
+power = 6.0
+drop_chance = 0.3
+damage = 40
+damage_factor = { peaceful = 0.0, easy = 0.6, hard = 1.4 }
+radius = 8.0
+knockback_speed = 12.0
+knockback_lift = 6.0
+hop_speed = 1.0
+shake_degrees = 3.0
+flash = "#cfe8b8"
+fuse_particles = { kind = "core:fuse_spark", count = 1, spread = 0.1 }
+blast_particles = [
+    { kind = "core:blast_flash", count = 26, spread = 1.6 },
+    { kind = "core:blast_ember", count = 60, spread = 2.2 },
+    { kind = "core:blast_smoke", count = 44, spread = 2.6 }
+]
+
+[signal]
+kind = "ignites"

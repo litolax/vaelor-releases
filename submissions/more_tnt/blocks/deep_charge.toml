@@ -1,0 +1,35 @@
+# Глубинный заряд / Deep Charge: Компактный взрыв вглубь: чистит шахту без лишней воронки.
+sounds = "core:thunder_crate"
+render = "opaque"
+map_color = "#00897b"
+hardness = 0.5
+blast_resistance = 0.0
+tool = "axe"
+tags = ["ignitable"]
+
+[textures]
+top = "more_tnt:block/deep_charge_top"
+side = "more_tnt:block/deep_charge_side"
+bottom = "more_tnt:block/deep_charge_bottom"
+
+[explosive]
+fuse_secs = 3.0
+chain_fuse_secs = [0.2, 0.8]
+power = 4.0
+drop_chance = 1.0
+damage = 10
+damage_factor = { peaceful = 0.0, easy = 0.5, hard = 1.2 }
+radius = 3.5
+knockback_speed = 4.0
+knockback_lift = 2.0
+hop_speed = 1.0
+shake_degrees = 1.0
+flash = "#a8f0e0"
+fuse_particles = { kind = "core:fuse_spark", count = 1, spread = 0.1 }
+blast_particles = [
+    { kind = "core:blast_flash", count = 10, spread = 0.9 },
+    { kind = "core:blast_smoke", count = 28, spread = 1.4 }
+]
+
+[signal]
+kind = "ignites"

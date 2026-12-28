@@ -1,0 +1,37 @@
+# Атомная бомба / Atomic Bomb: Последний аргумент: радиус 128, урон 1000, фитиль 60 секунд.
+sounds = "core:thunder_crate"
+render = "opaque"
+map_color = "#c8ff3d"
+hardness = 0.5
+blast_resistance = 0.0
+tool = "axe"
+tags = ["ignitable"]
+
+[textures]
+top = "more_tnt:block/atomic_bomb_top"
+side = "more_tnt:block/atomic_bomb_side"
+bottom = "more_tnt:block/atomic_bomb_bottom"
+
+[explosive]
+fuse_secs = 60.0
+chain_fuse_secs = [4.0, 10.0]
+power = 64.0
+drop_chance = 0.02
+damage = 1000
+damage_factor = { peaceful = 0.0, easy = 0.6, hard = 1.5 }
+radius = 128.0
+knockback_speed = 90.0
+knockback_lift = 70.0
+throws_items = true
+hop_speed = 6.0
+shake_degrees = 10.0
+flash = "#f2ffe0"
+fuse_particles = { kind = "core:fuse_spark", count = 1, spread = 0.1 }
+blast_particles = [
+    { kind = "core:blast_flash", count = 120, spread = 7.0 },
+    { kind = "core:blast_ember", count = 240, spread = 8.0 },
+    { kind = "core:blast_smoke", count = 240, spread = 8.0 }
+]
+
+[signal]
+kind = "ignites"

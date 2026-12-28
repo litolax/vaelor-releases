@@ -1,0 +1,35 @@
+# Шахтёрский заряд: слабый взрыв, все выбитые блоки падают предметами.
+sounds = "core:thunder_crate"
+render = "opaque"
+map_color = "#c9a23a"
+hardness = 0.5
+blast_resistance = 0.0
+tool = "axe"
+tags = ["ignitable"]
+
+[textures]
+top = "more_tnt:block/mining_charge_top"
+side = "more_tnt:block/mining_charge_side"
+bottom = "more_tnt:block/mining_charge_bottom"
+
+[explosive]
+fuse_secs = 3.0
+chain_fuse_secs = [0.2, 0.8]
+power = 3.0
+drop_chance = 1.0
+damage = 8
+damage_factor = { peaceful = 0.0, easy = 0.5, hard = 1.25 }
+radius = 4.0
+knockback_speed = 5.0
+knockback_lift = 3.0
+hop_speed = 2.0
+shake_degrees = 1.0
+flash = "#ffe7a8"
+fuse_particles = { kind = "core:fuse_spark", count = 1, spread = 0.1 }
+blast_particles = [
+    { kind = "core:blast_flash", count = 6, spread = 0.5 },
+    { kind = "core:blast_smoke", count = 30, spread = 1.5 },
+]
+
+[signal]
+kind = "ignites"

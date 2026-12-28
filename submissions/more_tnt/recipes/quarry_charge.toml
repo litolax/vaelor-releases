@@ -1,0 +1,3 @@
+type = "shapeless"
+ingredients = ["more_tnt:mining_charge", "core:cobblestone"]
+result = { item = "more_tnt:quarry_charge" }

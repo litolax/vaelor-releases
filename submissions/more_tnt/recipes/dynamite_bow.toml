@@ -1,0 +1,4 @@
+# An ordinary bow with a dynamite strapped on: shoots more_tnt:dynamite_arrow.
+type = "shapeless"
+ingredients = ["core:bow", "core:thunder_crate"]
+result = { item = "more_tnt:dynamite_bow" }

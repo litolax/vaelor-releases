@@ -1,0 +1,36 @@
+# Скорый динамит / Quick TNT: Фитиль меньше секунды, но взрыв серьёзный. Не зевайте.
+sounds = "core:thunder_crate"
+render = "opaque"
+map_color = "#ff4d2e"
+hardness = 0.5
+blast_resistance = 0.0
+tool = "axe"
+tags = ["ignitable"]
+
+[textures]
+top = "more_tnt:block/quick_tnt_top"
+side = "more_tnt:block/quick_tnt_side"
+bottom = "more_tnt:block/quick_tnt_bottom"
+
+[explosive]
+fuse_secs = 0.9
+chain_fuse_secs = [0.05, 0.3]
+power = 4.5
+drop_chance = 0.3
+damage = 36
+damage_factor = { peaceful = 0.0, easy = 0.55, hard = 1.35 }
+radius = 6.0
+knockback_speed = 10.0
+knockback_lift = 5.0
+hop_speed = 8.0
+shake_degrees = 4.0
+flash = "#ff8060"
+fuse_particles = { kind = "core:fuse_spark", count = 1, spread = 0.1 }
+blast_particles = [
+    { kind = "core:blast_flash", count = 18, spread = 1.2 },
+    { kind = "core:blast_ember", count = 50, spread = 2.0 },
+    { kind = "core:blast_smoke", count = 24, spread = 1.8 }
+]
+
+[signal]
+kind = "ignites"

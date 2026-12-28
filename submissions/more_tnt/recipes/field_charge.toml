@@ -1,0 +1,4 @@
+type = "shaped"
+pattern = ["#s", "s#"]
+key = { "#" = "core:thunder_crate", "s" = "core:stick" }
+result = { item = "more_tnt:field_charge", count = 2 }

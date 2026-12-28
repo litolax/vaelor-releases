@@ -1,0 +1,4 @@
+type = "shaped"
+pattern = ["nnn", "n*n", "nnn"]
+key = { "n" = "more_tnt:nova_charge", "*" = "core:iron_block" }
+result = { item = "more_tnt:doomsday_charge" }

@@ -1,0 +1,35 @@
+# Дымовой заряд / Smoke Charge: Почти безопасен, зато поднимает гору дыма.
+sounds = "core:thunder_crate"
+render = "opaque"
+map_color = "#90a4ae"
+hardness = 0.5
+blast_resistance = 0.0
+tool = "axe"
+tags = ["ignitable"]
+
+[textures]
+top = "more_tnt:block/smoke_charge_top"
+side = "more_tnt:block/smoke_charge_side"
+bottom = "more_tnt:block/smoke_charge_bottom"
+
+[explosive]
+fuse_secs = 2.5
+chain_fuse_secs = [0.2, 0.8]
+power = 1.5
+drop_chance = 1.0
+damage = 2
+damage_factor = { peaceful = 0.0, easy = 0.4, hard = 1.0 }
+radius = 3.0
+knockback_speed = 2.0
+knockback_lift = 1.0
+hop_speed = 2.0
+shake_degrees = 0.5
+flash = "#d9dee3"
+fuse_particles = { kind = "core:fuse_spark", count = 1, spread = 0.1 }
+blast_particles = [
+    { kind = "core:blast_smoke", count = 160, spread = 3.0 },
+    { kind = "core:blast_smoke", count = 100, spread = 4.5 }
+]
+
+[signal]
+kind = "ignites"

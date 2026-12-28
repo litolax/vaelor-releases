@@ -1,0 +1,36 @@
+# Полевой заряд / Field Charge: Универсальный заряд для полевых работ: ровный взрыв без крайностей.
+sounds = "core:thunder_crate"
+render = "opaque"
+map_color = "#558b2f"
+hardness = 0.5
+blast_resistance = 0.0
+tool = "axe"
+tags = ["ignitable"]
+
+[textures]
+top = "more_tnt:block/field_charge_top"
+side = "more_tnt:block/field_charge_side"
+bottom = "more_tnt:block/field_charge_bottom"
+
+[explosive]
+fuse_secs = 3.5
+chain_fuse_secs = [0.2, 0.8]
+power = 3.5
+drop_chance = 0.6
+damage = 20
+damage_factor = { peaceful = 0.0, easy = 0.5, hard = 1.25 }
+radius = 4.5
+knockback_speed = 8.0
+knockback_lift = 4.0
+hop_speed = 3.0
+shake_degrees = 1.5
+flash = "#ffe4b0"
+fuse_particles = { kind = "core:fuse_spark", count = 1, spread = 0.1 }
+blast_particles = [
+    { kind = "core:blast_flash", count = 14, spread = 0.9 },
+    { kind = "core:blast_ember", count = 24, spread = 1.5 },
+    { kind = "core:blast_smoke", count = 20, spread = 1.6 }
+]
+
+[signal]
+kind = "ignites"

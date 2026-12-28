@@ -1,0 +1,37 @@
+# Тяжёлый динамит / Heavy TNT: Тяжёлый заряд: длинный фитиль, большая воронка и урон.
+sounds = "core:thunder_crate"
+render = "opaque"
+map_color = "#283593"
+hardness = 0.5
+blast_resistance = 0.0
+tool = "axe"
+tags = ["ignitable"]
+
+[textures]
+top = "more_tnt:block/heavy_tnt_top"
+side = "more_tnt:block/heavy_tnt_side"
+bottom = "more_tnt:block/heavy_tnt_bottom"
+
+[explosive]
+fuse_secs = 6.5
+chain_fuse_secs = [0.4, 1.2]
+power = 6.5
+drop_chance = 0.2
+damage = 65
+damage_factor = { peaceful = 0.0, easy = 0.6, hard = 1.5 }
+radius = 9.0
+knockback_speed = 16.0
+knockback_lift = 8.0
+throws_items = true
+hop_speed = 3.0
+shake_degrees = 4.0
+flash = "#ffe8b0"
+fuse_particles = { kind = "core:fuse_spark", count = 1, spread = 0.1 }
+blast_particles = [
+    { kind = "core:blast_flash", count = 32, spread = 1.8 },
+    { kind = "core:blast_ember", count = 70, spread = 2.4 },
+    { kind = "core:blast_smoke", count = 60, spread = 3.0 }
+]
+
+[signal]
+kind = "ignites"
