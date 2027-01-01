@@ -20,7 +20,7 @@ format_version = 1
 id = "dynamite_plus"
 name = "Dynamite+"
 version = "1.0.0"
-vaelor = ">=0.2.0, <0.3.0"
+vaelor = ">=0.3.0, <0.4.0"
 api_version = 1
 
 [dependencies]
